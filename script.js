@@ -7,9 +7,9 @@ let bingoOptions = [
     "cat bastion or cassidy or widow",
     "voice line spam",
     "level 200+ character on either team",
-    "ŁUKAAAAAAAAAAAASZ<br>(ruszelnet goes out)",
+    "ŁUKAAAAAAAAAAAASZ<br>(internet goes out)",
     "\"masz bana masz bana\"",
-    "rage of the severian",
+    "teammate with 40+ elims",
     "eichenwalde landslide win (meow meow meow)",
     "dps moira",
     "repeated person in back to back matches",
@@ -24,19 +24,20 @@ let bingoOptions = [
     "a wild Zerin appears!",
     "out of nowhere death",
     "alt-tabbed when a mercy resurrects you",
-    "lost connection to game server",
     "yeah stand in the fucking disruptor good work<br><small>(sb dies from it)</small>",
     "esoteric character played by one of us",
     "edaters in either team",
     "one of us gets an environmental kill",
-    "funny number in character select screen (via levels)",
+    "funny number in character select screen (levels)",
     "tank counterpicks after one death",
     "someone screams their character's ult",
     "wysi (anywhere in game)",
     "something horny is said",
-    "lucio doesnt fucking die",
+    "enemy lucio doesnt fucking die",
     "accidental fall into the void",
-    "funny number in scoreboard"
+    "funny number in scoreboard",
+    "CWELU GIIIIIIIIIIIŃ (nanoblade)",
+    "total defeat <small>(we don't capture ANYTHING in control/hybrid)</small>"
 ]
 function randomize() {
     let rollOptions = bingoOptions
