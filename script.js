@@ -7,7 +7,7 @@ let bingoOptions = [
     "cat bastion or cassidy or widow",
     "voice line spam",
     "level 200+ character on either team",
-    "ŁUKAAAAAAAAAAAASZ<br>(internet goes out)",
+    "ŁUKAAAAAAAAAAAASZ<br><small>(internet goes out)</small>",
     "\"masz bana masz bana\"",
     "teammate with 40+ elims",
     "eichenwalde landslide win (meow meow meow)",
@@ -19,7 +19,7 @@ let bingoOptions = [
     "Alice sleeps an ulting enemy",
     "actually good mercy random",
     "same person gets potg 3x in a row",
-    "enemy mirrors our tank (at any point)",
+    "enemy mirrors our tank <br><small>(at any point)</small>",
     "shion + mizuki in enemy team (grooming)",
     "a wild Zerin appears!",
     "out of nowhere death",
@@ -28,7 +28,7 @@ let bingoOptions = [
     "esoteric character played by one of us",
     "edaters in either team",
     "one of us gets an environmental kill",
-    "funny number in character select screen (levels)",
+    "funny number in character select screen <small>(hero levels)</small>",
     "tank counterpicks after one death",
     "someone screams their character's ult",
     "wysi (anywhere in game)",
@@ -36,14 +36,21 @@ let bingoOptions = [
     "enemy lucio doesnt fucking die",
     "accidental fall into the void",
     "funny number in scoreboard",
-    "CWELU GIIIIIIIIIIIŃ (nanoblade)",
-    "total defeat <small>(we don't capture ANYTHING in control/hybrid)</small>"
+    "CWELU GIIIIIIIIIIIŃ <small>(nanoblade)</small>",
+    "total defeat <small>(we don't capture ANYTHING in control/hybrid/push)</small>",
+    "lost connection to game server <small>(blizzard's fault)</small>",
+    "someone posts cringe in chat",
+    "solo ult",
+    "3 deaths from a hanzo headshot",
+    "bracia pierdolec (the shimadas)",
+    "someone dies from junkrat passive"
 ]
 function randomize() {
     let rollOptions = bingoOptions
     document.querySelectorAll(".bingoOption").forEach(element => {
         let r = Math.random()
         element.classList.remove("green")
+        element.classList.remove("yellow")
         let value = Math.ceil(r*rollOptions.length-1)
         let result = rollOptions[value]
         rollOptions=rollOptions.filter((x)=>x!=result)
@@ -53,8 +60,14 @@ function randomize() {
 }
 document.querySelectorAll(".bingoOption").forEach(element => {
     element.addEventListener("click", () => {
-        element.classList.toggle("green");
-    }
+        element.classList.remove("yellow")
+        element.classList.toggle("green")
+    },
+    element.addEventListener("contextmenu", (event) => {
+        event.preventDefault()
+        element.classList.remove("green")
+        element.classList.toggle("yellow")
+    })
 )})
 // let i = 0
 // let done = false
