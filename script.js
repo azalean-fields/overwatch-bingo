@@ -22,7 +22,7 @@ let bingoOptions = [
     "enemy mirrors our tank <br><small>(at any point)</small>",
     "shion + mizuki in enemy team<br><small>(the joke is grooming)</small>",
     "a wild Zerin appears!",
-    "randomly dying from a hanzo/widow",
+    "randomly dying due to hanzo/widow",
     "alt-tabbed when a mercy resurrects you",
     "yeah stand in the fucking disruptor good work<br><small>(sb dies from it)</small>",
     "esoteric character played by one of us",
