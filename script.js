@@ -20,7 +20,7 @@ let bingoOptions = [
     "actually good mercy random",
     "same person gets potg 3x in a row",
     "enemy mirrors our tank <br><small>(at any point)</small>",
-    "shion + mizuki in enemy team<br><small>(the joke is grooming)</small>",
+    "shion + mizuki in one team<br><small>(the joke is grooming)</small>",
     "a wild Zerin appears!",
     "randomly dying due to hanzo/widow",
     "alt-tabbed when a mercy resurrects you",
@@ -41,8 +41,10 @@ let bingoOptions = [
     "lost connection to game server <small>(blizzard's fault)</small>",
     "someone posts cringe in chat",
     "solo ult",
-    "bracia pierdolec <small>(the shimadas)</small>",
-    "someone dies from junkrat's passive"
+    "bracia pierdolec<br><small>(the shimadas)</small>",
+    "someone dies from junkrat's passive",
+    "genji deflect kill",
+    "first teamfight ends with a team kill"
 ]
 function randomize() {
     let rollOptions = bingoOptions
