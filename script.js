@@ -7,7 +7,7 @@ let bingoOptions = [
     "cat bastion or cassidy or widow",
     "voice line spam",
     "level 200+ character on either team",
-    "ŁUKAAAAAAAAAAAASZ<br><small>(internet goes out)</small>",
+    "ŁUKAAASZ<br><small>(internet goes out)</small>",
     "\"masz bana masz bana\"",
     "teammate with 30+ elims",
     "eichenwalde landslide win<br><small>(meow meow meow)</small>",
@@ -31,20 +31,22 @@ let bingoOptions = [
     "funny number in character select screen <small>(hero levels)</small>",
     "counterpicking after one death",
     "someone screams their character's ult",
-    "wysi<small>(anywhere in game)</small>",
+    "wysi<br><small>(anywhere in game)</small>",
     "something horny is said",
     "enemy lucio doesnt fucking die",
     "accidental fall into the void",
     "funny number in scoreboard",
     "CWELU GIIIIIIIIIIIŃ <small>(nanoblade)</small>",
-    "total defeat <small>(we don't capture ANYTHING in control/hybrid/push)</small>",
+    "total defeat <small>(we don't capture ANYTHING)</small>",
     "lost connection to game server <small>(blizzard's fault)</small>",
     "someone posts cringe in chat",
     "solo ult",
     "bracia pierdolec<br><small>(the shimadas)</small>",
     "someone dies from junkrat's passive",
     "genji deflect kill",
-    "first teamfight ends with a team kill"
+    "first teamfight ends with a team kill",
+    "first try basketball shot on control",
+    "fat finger ult"
 ]
 function randomize() {
     let rollOptions = bingoOptions
@@ -55,7 +57,7 @@ function randomize() {
         let value = Math.ceil(r*rollOptions.length-1)
         let result = rollOptions[value]
         rollOptions=rollOptions.filter((x)=>x!=result)
-        element.innerHTML = result;
+        element.innerHTML = result
     })
     freeSpace.innerHTML = "one of us plays our main<br><b>(free space)</b>"
 }
