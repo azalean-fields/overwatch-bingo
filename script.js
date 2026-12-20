@@ -46,7 +46,8 @@ let bingoOptions = [
     "genji deflect kill",
     "first teamfight ends with a team kill",
     "first try basketball shot on control",
-    "fat finger ult"
+    "fat finger ult",
+    "cucked by map design<br><small>(walking backwards into a wall and dying)</small>"
 ]
 function randomize() {
     let rollOptions = bingoOptions
