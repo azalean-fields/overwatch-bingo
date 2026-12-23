@@ -22,7 +22,7 @@ let bingoOptions = [
     "enemy mirrors our tank <br><small>(at any point)</small>",
     "shion + mizuki in one team<br><small>(the joke is grooming)</small>",
     "a wild Zerin appears!",
-    "randomly dying due to hanzo/widow/zen",
+    "randomly dying due to hanzo, widow or zen",
     "alt-tabbed when a mercy resurrects you",
     "yeah stand in the fucking disruptor good work<br><small>(sb dies to it or cyberspace)</small>",
     "esoteric character played by one of us",
@@ -47,7 +47,8 @@ let bingoOptions = [
     "first teamfight ends with a team kill",
     "first try basketball shot on control",
     "fat finger ult",
-    "cucked by map design<br><small>(walking backwards into a wall and dying)</small>"
+    "cucked by map design<br><small>(walking backwards into a wall and dying)</small>",
+    "Alice gets solo ulted by rip-tire"
 ]
 function randomize() {
     let rollOptions = bingoOptions
